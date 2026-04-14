@@ -2,9 +2,12 @@ import { Button } from '@/components/ui/button'
 import banner from '../assets/l1.jpeg'
 import { Input } from "@/components/ui/input"
 import { useEffect, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 
 
 export default function Login() {
+
+  const navigate = useNavigate()
   const [username, setUsername] = useState("")
   const [password, setPassword] = useState("")
   const [isDisabled, setIsDisabled] = useState(true)
@@ -72,7 +75,7 @@ export default function Login() {
             onClick={() => {
               localStorage.setItem("username", username)
               localStorage.setItem("password", password)
-              
+              navigate("/home")
             }}
             
             className={`h-15 w-110 rounded-4xl ${

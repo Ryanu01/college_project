@@ -1,5 +1,8 @@
+import { Navbar } from "@/components/navbar";
+
 export function Home() {
   return <div>
-    Home page
+
+    <Navbar />
   </div>
 }
